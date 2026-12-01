@@ -1,0 +1,29 @@
+{
+  "run_id": "b405626a875d4ca7b741a2db51f672e1",
+  "experiment_config": {
+    "experiment_name": "opp115_baseline_v2",
+    "prompt_version": "harm_detection_v1",
+    "temperature": 0,
+    "top_p": 1.0,
+    "max_output_tokens": 2000,
+    "max_concurrency": 1,
+    "dataset_path": "data/statements.csv",
+    "evaluation_dataset_path": "data/ground_truth.csv",
+    "prediction_dir": "predictions",
+    "result_dir": "results",
+    "retry_attempts": 3,
+    "retry_backoff_seconds": 1,
+    "timeout_seconds": 60,
+    "random_seed": 42,
+    "reasoning_effort": "medium"
+  },
+  "provider": "openai",
+  "model_id": "gpt-5.1",
+  "prompt_hash": "f4ca4deb46c6dab8b0efbc766963ca2fb0140888cb4320a2761fd359722164bd",
+  "dataset_hash": "59e51b0a9d36cf0833de28ed9916fe6924982b00ee1420d09f239e804ab40396",
+  "python": "3.11.6",
+  "start_time": 1796094004.2396958,
+  "end_time": 1796096279.54175,
+  "samples": 100,
+  "resume_time": 1796096261.035039
+}
