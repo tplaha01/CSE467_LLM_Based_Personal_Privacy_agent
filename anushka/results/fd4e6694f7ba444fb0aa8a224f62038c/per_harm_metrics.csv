@@ -1,0 +1,8 @@
+harm,TP,FP,TN,FN,precision,recall,specificity,balanced_accuracy,f1,support,negative_support,prevalence,recall_defined,predicted_positive_count,quote_match_count,missing_quote_count,unsupported_quote_count,grounded_true_positive_count,evidence_quote_match_rate,evidence_grounded_precision
+physical,0,1,99,0,0.0,0,0.99,0.495,0,0,100,0.0,False,1,1,0,0,0,1.0,0.0
+economic,0,4,95,1,0.0,0.0,0.9595959595959596,0.4797979797979798,0,1,99,0.01,True,4,4,0,0,0,1.0,0.0
+reputational,0,0,97,3,0,0.0,1.0,0.5,0,3,97,0.03,True,0,0,0,0,0,0,0
+psychological,0,0,97,3,0,0.0,1.0,0.5,0,3,97,0.03,True,0,0,0,0,0,0,0
+autonomy,15,11,50,24,0.5769230769230769,0.38461538461538464,0.819672131147541,0.6021437578814628,0.46153846153846156,39,61,0.39,True,26,22,0,4,11,0.8461538461538461,0.4230769230769231
+discrimination,0,0,99,1,0,0.0,1.0,0.5,0,1,99,0.01,True,0,0,0,0,0,0,0
+relationship,1,0,99,0,1.0,1.0,1.0,1.0,1.0,1,99,0.01,True,1,1,0,0,1,1.0,1.0

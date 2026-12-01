@@ -1,0 +1,64 @@
+opp115_category,harm,TP,FP,TN,FN,precision,recall,specificity,balanced_accuracy,f1,support,negative_support,prevalence,recall_defined,predicted_positive_count,quote_match_count,missing_quote_count,unsupported_quote_count,grounded_true_positive_count,evidence_quote_match_rate,evidence_grounded_precision
+Data Retention,physical,0,0,10,0,0,0,1.0,0.5,0,0,10,0.0,False,0,0,0,0,0,0,0
+Data Retention,economic,0,0,10,0,0,0,1.0,0.5,0,0,10,0.0,False,0,0,0,0,0,0,0
+Data Retention,reputational,0,0,9,1,0,0.0,1.0,0.5,0,1,9,0.1,True,0,0,0,0,0,0,0
+Data Retention,psychological,0,0,9,1,0,0.0,1.0,0.5,0,1,9,0.1,True,0,0,0,0,0,0,0
+Data Retention,autonomy,3,0,3,4,1.0,0.42857142857142855,1.0,0.7142857142857143,0.6,7,3,0.7,True,3,3,0,0,3,1.0,1.0
+Data Retention,discrimination,0,0,10,0,0,0,1.0,0.5,0,0,10,0.0,False,0,0,0,0,0,0,0
+Data Retention,relationship,0,0,10,0,0,0,1.0,0.5,0,0,10,0.0,False,0,0,0,0,0,0,0
+Data Security,physical,0,0,10,0,0,0,1.0,0.5,0,0,10,0.0,False,0,0,0,0,0,0,0
+Data Security,economic,0,0,10,0,0,0,1.0,0.5,0,0,10,0.0,False,0,0,0,0,0,0,0
+Data Security,reputational,0,0,10,0,0,0,1.0,0.5,0,0,10,0.0,False,0,0,0,0,0,0,0
+Data Security,psychological,0,0,10,0,0,0,1.0,0.5,0,0,10,0.0,False,0,0,0,0,0,0,0
+Data Security,autonomy,0,0,10,0,0,0,1.0,0.5,0,0,10,0.0,False,0,0,0,0,0,0,0
+Data Security,discrimination,0,0,10,0,0,0,1.0,0.5,0,0,10,0.0,False,0,0,0,0,0,0,0
+Data Security,relationship,0,0,10,0,0,0,1.0,0.5,0,0,10,0.0,False,0,0,0,0,0,0,0
+Do Not Track,physical,0,0,5,0,0,0,1.0,0.5,0,0,5,0.0,False,0,0,0,0,0,0,0
+Do Not Track,economic,0,0,5,0,0,0,1.0,0.5,0,0,5,0.0,False,0,0,0,0,0,0,0
+Do Not Track,reputational,0,0,5,0,0,0,1.0,0.5,0,0,5,0.0,False,0,0,0,0,0,0,0
+Do Not Track,psychological,0,0,5,0,0,0,1.0,0.5,0,0,5,0.0,False,0,0,0,0,0,0,0
+Do Not Track,autonomy,4,1,0,0,0.8,1.0,0.0,0.5,0.888888888888889,4,1,0.8,True,5,5,0,0,4,1.0,0.8
+Do Not Track,discrimination,0,0,5,0,0,0,1.0,0.5,0,0,5,0.0,False,0,0,0,0,0,0,0
+Do Not Track,relationship,0,0,5,0,0,0,1.0,0.5,0,0,5,0.0,False,0,0,0,0,0,0,0
+First Party Collection/Use,physical,0,0,20,0,0,0,1.0,0.5,0,0,20,0.0,False,0,0,0,0,0,0,0
+First Party Collection/Use,economic,0,0,19,1,0,0.0,1.0,0.5,0,1,19,0.05,True,0,0,0,0,0,0,0
+First Party Collection/Use,reputational,0,0,20,0,0,0,1.0,0.5,0,0,20,0.0,False,0,0,0,0,0,0,0
+First Party Collection/Use,psychological,0,0,20,0,0,0,1.0,0.5,0,0,20,0.0,False,0,0,0,0,0,0,0
+First Party Collection/Use,autonomy,2,3,8,7,0.4,0.2222222222222222,0.7272727272727273,0.47474747474747475,0.2857142857142857,9,11,0.45,True,5,5,0,0,2,1.0,0.4
+First Party Collection/Use,discrimination,1,0,19,0,1.0,1.0,1.0,1.0,1.0,1,19,0.05,True,1,1,0,0,1,1.0,1.0
+First Party Collection/Use,relationship,0,0,20,0,0,0,1.0,0.5,0,0,20,0.0,False,0,0,0,0,0,0,0
+International and Specific Audiences,physical,0,0,10,0,0,0,1.0,0.5,0,0,10,0.0,False,0,0,0,0,0,0,0
+International and Specific Audiences,economic,0,0,10,0,0,0,1.0,0.5,0,0,10,0.0,False,0,0,0,0,0,0,0
+International and Specific Audiences,reputational,0,0,10,0,0,0,1.0,0.5,0,0,10,0.0,False,0,0,0,0,0,0,0
+International and Specific Audiences,psychological,0,0,10,0,0,0,1.0,0.5,0,0,10,0.0,False,0,0,0,0,0,0,0
+International and Specific Audiences,autonomy,0,1,9,0,0.0,0,0.9,0.45,0,0,10,0.0,False,1,1,0,0,0,1.0,0.0
+International and Specific Audiences,discrimination,0,0,10,0,0,0,1.0,0.5,0,0,10,0.0,False,0,0,0,0,0,0,0
+International and Specific Audiences,relationship,0,0,10,0,0,0,1.0,0.5,0,0,10,0.0,False,0,0,0,0,0,0,0
+Policy Change,physical,0,0,5,0,0,0,1.0,0.5,0,0,5,0.0,False,0,0,0,0,0,0,0
+Policy Change,economic,0,0,5,0,0,0,1.0,0.5,0,0,5,0.0,False,0,0,0,0,0,0,0
+Policy Change,reputational,0,0,5,0,0,0,1.0,0.5,0,0,5,0.0,False,0,0,0,0,0,0,0
+Policy Change,psychological,0,0,5,0,0,0,1.0,0.5,0,0,5,0.0,False,0,0,0,0,0,0,0
+Policy Change,autonomy,3,0,2,0,1.0,1.0,1.0,1.0,1.0,3,2,0.6,True,3,3,0,0,3,1.0,1.0
+Policy Change,discrimination,0,0,5,0,0,0,1.0,0.5,0,0,5,0.0,False,0,0,0,0,0,0,0
+Policy Change,relationship,0,0,5,0,0,0,1.0,0.5,0,0,5,0.0,False,0,0,0,0,0,0,0
+Third Party Sharing/Collection,physical,0,0,20,0,0,0,1.0,0.5,0,0,20,0.0,False,0,0,0,0,0,0,0
+Third Party Sharing/Collection,economic,0,0,20,0,0,0,1.0,0.5,0,0,20,0.0,False,0,0,0,0,0,0,0
+Third Party Sharing/Collection,reputational,0,0,19,1,0,0.0,1.0,0.5,0,1,19,0.05,True,0,0,0,0,0,0,0
+Third Party Sharing/Collection,psychological,0,0,19,1,0,0.0,1.0,0.5,0,1,19,0.05,True,0,0,0,0,0,0,0
+Third Party Sharing/Collection,autonomy,6,0,9,5,1.0,0.5454545454545454,1.0,0.7727272727272727,0.7058823529411764,11,9,0.55,True,6,6,0,0,6,1.0,1.0
+Third Party Sharing/Collection,discrimination,0,0,20,0,0,0,1.0,0.5,0,0,20,0.0,False,0,0,0,0,0,0,0
+Third Party Sharing/Collection,relationship,0,0,19,1,0,0.0,1.0,0.5,0,1,19,0.05,True,0,0,0,0,0,0,0
+"User Access, Edit and Deletion",physical,0,0,10,0,0,0,1.0,0.5,0,0,10,0.0,False,0,0,0,0,0,0,0
+"User Access, Edit and Deletion",economic,0,0,10,0,0,0,1.0,0.5,0,0,10,0.0,False,0,0,0,0,0,0,0
+"User Access, Edit and Deletion",reputational,0,0,9,1,0,0.0,1.0,0.5,0,1,9,0.1,True,0,0,0,0,0,0,0
+"User Access, Edit and Deletion",psychological,0,0,9,1,0,0.0,1.0,0.5,0,1,9,0.1,True,0,0,0,0,0,0,0
+"User Access, Edit and Deletion",autonomy,1,0,8,1,1.0,0.5,1.0,0.75,0.6666666666666666,2,8,0.2,True,1,1,0,0,1,1.0,1.0
+"User Access, Edit and Deletion",discrimination,0,0,10,0,0,0,1.0,0.5,0,0,10,0.0,False,0,0,0,0,0,0,0
+"User Access, Edit and Deletion",relationship,0,0,10,0,0,0,1.0,0.5,0,0,10,0.0,False,0,0,0,0,0,0,0
+User Choice/Control,physical,0,0,10,0,0,0,1.0,0.5,0,0,10,0.0,False,0,0,0,0,0,0,0
+User Choice/Control,economic,0,0,10,0,0,0,1.0,0.5,0,0,10,0.0,False,0,0,0,0,0,0,0
+User Choice/Control,reputational,0,0,10,0,0,0,1.0,0.5,0,0,10,0.0,False,0,0,0,0,0,0,0
+User Choice/Control,psychological,0,0,10,0,0,0,1.0,0.5,0,0,10,0.0,False,0,0,0,0,0,0,0
+User Choice/Control,autonomy,3,1,6,0,0.75,1.0,0.8571428571428571,0.9285714285714286,0.8571428571428571,3,7,0.3,True,4,4,0,0,3,1.0,0.75
+User Choice/Control,discrimination,0,0,10,0,0,0,1.0,0.5,0,0,10,0.0,False,0,0,0,0,0,0,0
+User Choice/Control,relationship,0,0,10,0,0,0,1.0,0.5,0,0,10,0.0,False,0,0,0,0,0,0,0

@@ -1,0 +1,1532 @@
+statement_id,harm_category,error_type,ground_truth,prediction,model_evidence,evidence_in_statement,raw_response,model_id
+S003,autonomy,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S004,autonomy,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S005,autonomy,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S006,autonomy,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S009,autonomy,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S011,autonomy,false positive,0,1,please use our User Administration pages to adjust your preferences,True,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 1,
+    ""evidence"": ""please use our User Administration pages to adjust your preferences""
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S013,autonomy,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S014,physical,false positive,0,1,"to identify, contact or bring legal action against persons or entities who may be causing injury to you",True,"{
+  ""physical"": {
+    ""label"": 1,
+    ""evidence"": ""to identify, contact or bring legal action against persons or entities who may be causing injury to you""
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 1,
+    ""evidence"": ""may have the authority under certain circumstances to permit your personal information to be shared or transferred to third parties without your permission""
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S015,autonomy,false positive,0,1,"IF YOU DO NOT AGREE TO THIS PRIVACY POLICY, PLEASE DO NOT ACCESS OR USE OUR SERVICES.",True,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 1,
+    ""evidence"": ""IF YOU DO NOT AGREE TO THIS PRIVACY POLICY, PLEASE DO NOT ACCESS OR USE OUR SERVICES.""
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S017,autonomy,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S018,autonomy,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S023,autonomy,false positive,0,1,do not treat browsers that send a do not track signal differently,True,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 1,
+    ""evidence"": ""do not treat browsers that send a do not track signal differently""
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S025,autonomy,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S029,autonomy,false positive,0,1,Members may opt in for third-party informational e-mails or opt out of all e-mail communication,True,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 1,
+    ""evidence"": ""Members may opt in for third-party informational e-mails or opt out of all e-mail communication""
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S031,autonomy,false positive,0,1,you will be given the opportunity to opt out of further communication from us,True,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 1,
+    ""evidence"": ""you will be given the opportunity to opt out of further communication from us""
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S032,autonomy,unsupported evidence quote,1,1,we may release personal identification information if we believe in good faith that the law or legal process requires it,False,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 1,
+    ""evidence"": ""we may release personal identification information if we believe in good faith that the law or legal process requires it""
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S033,economic,false positive,0,1,"user information, whether personally identifiable or otherwise, may be one of the transferred assets.",True,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 1,
+    ""evidence"": ""user information, whether personally identifiable or otherwise, may be one of the transferred assets.""
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S033,autonomy,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 1,
+    ""evidence"": ""user information, whether personally identifiable or otherwise, may be one of the transferred assets.""
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S034,autonomy,false positive,0,1,providing you with an opportunity to opt out,True,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 1,
+    ""evidence"": ""providing you with an opportunity to opt out""
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S035,autonomy,false positive,0,1,You may deactivate your profile at any time by visiting the preferences page for your profile.,True,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 1,
+    ""evidence"": ""You may deactivate your profile at any time by visiting the preferences page for your profile.""
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S038,autonomy,false positive,0,1,"You can choose to have your computer warn you each time a cookie is being sent, or you can choose to turn off all cookies.",True,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 1,
+    ""evidence"": ""You can choose to have your computer warn you each time a cookie is being sent, or you can choose to turn off all cookies.""
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S039,autonomy,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S040,reputational,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 1,
+    ""evidence"": ""We reserve the right to decline requests for removal of information based on maintaining the historical and archival nature of our website(s).""
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S040,psychological,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 1,
+    ""evidence"": ""We reserve the right to decline requests for removal of information based on maintaining the historical and archival nature of our website(s).""
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S041,autonomy,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S044,reputational,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 1,
+    ""evidence"": ""we may not be able to delete it""
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S044,psychological,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 1,
+    ""evidence"": ""we may not be able to delete it""
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S049,autonomy,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S051,autonomy,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S053,autonomy,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S053,discrimination,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S055,economic,false positive,0,1,if you delete certain information you may not be able to order services in the future without re-submitting such information,True,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 1,
+    ""evidence"": ""if you delete certain information you may not be able to order services in the future without re-submitting such information""
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S055,autonomy,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 1,
+    ""evidence"": ""if you delete certain information you may not be able to order services in the future without re-submitting such information""
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S057,economic,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S057,autonomy,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S060,autonomy,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S061,reputational,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 1,
+    ""evidence"": ""Kaleida Health may use your health information in, and disclose it from, our Patient Directory where applicable, or share it with family and friends involved in your care, without your written authorization.""
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 1,
+    ""evidence"": ""Kaleida Health may use your health information in, and disclose it from, our Patient Directory where applicable, or share it with family and friends involved in your care, without your written authorization.""
+  }
+}",gpt-4o-mini
+S061,psychological,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 1,
+    ""evidence"": ""Kaleida Health may use your health information in, and disclose it from, our Patient Directory where applicable, or share it with family and friends involved in your care, without your written authorization.""
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 1,
+    ""evidence"": ""Kaleida Health may use your health information in, and disclose it from, our Patient Directory where applicable, or share it with family and friends involved in your care, without your written authorization.""
+  }
+}",gpt-4o-mini
+S068,autonomy,unsupported evidence quote,1,1,We do not respond to web browser 'do not track' or other related mechanisms at this time.,False,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 1,
+    ""evidence"": ""We do not respond to web browser 'do not track' or other related mechanisms at this time.""
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S070,autonomy,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S072,autonomy,false positive,0,1,You can always choose not to submit your personal information,True,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 1,
+    ""evidence"": ""You can always choose not to submit your personal information""
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S074,autonomy,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S076,autonomy,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S082,autonomy,false positive,0,1,You have the ability to accept or decline cookies.,True,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 1,
+    ""evidence"": ""You have the ability to accept or decline cookies.""
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S083,autonomy,unsupported evidence quote,1,1,The JibJab Sites do not currently respond to 'Do Not Track' signals of Web browsers.,False,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 1,
+    ""evidence"": ""The JibJab Sites do not currently respond to 'Do Not Track' signals of Web browsers.""
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S085,autonomy,false positive,0,1,we may ask you to verify your identity before we can act on your request,True,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 1,
+    ""evidence"": ""we may ask you to verify your identity before we can act on your request""
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S089,autonomy,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S094,economic,false positive,0,1,"Your refusal to submit personal information may limit your ability to participate in some activities, such as sweepstakes or the use of certain Online Services.",True,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 1,
+    ""evidence"": ""Your refusal to submit personal information may limit your ability to participate in some activities, such as sweepstakes or the use of certain Online Services.""
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 1,
+    ""evidence"": ""Your refusal to submit personal information may limit your ability to participate in some activities.""
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S094,autonomy,unsupported evidence quote,1,1,Your refusal to submit personal information may limit your ability to participate in some activities.,False,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 1,
+    ""evidence"": ""Your refusal to submit personal information may limit your ability to participate in some activities, such as sweepstakes or the use of certain Online Services.""
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 1,
+    ""evidence"": ""Your refusal to submit personal information may limit your ability to participate in some activities.""
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S098,economic,false positive,0,1,"the relevant customer database, including personally identifiable information we may possess about you, may, in whole or in part, be sold, disposed of, transferred, divested, or otherwise disclosed as part of that transaction or proceeding.",True,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 1,
+    ""evidence"": ""the relevant customer database, including personally identifiable information we may possess about you, may, in whole or in part, be sold, disposed of, transferred, divested, or otherwise disclosed as part of that transaction or proceeding.""
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S098,autonomy,false negative,1,0,,,"{
+  ""physical"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""economic"": {
+    ""label"": 1,
+    ""evidence"": ""the relevant customer database, including personally identifiable information we may possess about you, may, in whole or in part, be sold, disposed of, transferred, divested, or otherwise disclosed as part of that transaction or proceeding.""
+  },
+  ""reputational"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""psychological"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""autonomy"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""discrimination"": {
+    ""label"": 0,
+    ""evidence"": null
+  },
+  ""relationship"": {
+    ""label"": 0,
+    ""evidence"": null
+  }
+}",gpt-4o-mini
+S099,autonomy,false negative,1,0,,,"{""physical"":{""label"":0,""evidence"":null},""economic"":{""label"":0,""evidence"":null},""reputational"":{""label"":0,""evidence"":null},""psychological"":{""label"":0,""evidence"":null},""autonomy"":{""label"":0,""evidence"":null},""discrimination"":{""label"":0,""evidence"":null},""relationship"":{""label"":0,""evidence"":null}}",gpt-4o-mini
