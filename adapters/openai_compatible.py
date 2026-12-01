@@ -4,7 +4,7 @@ from pathlib import Path
 from .base import ModelAdapter, ModelResponse
 class OpenAICompatibleAdapter(ModelAdapter):
     def generate(self, system_prompt, user_prompt, config):
-        base=(os.getenv("OPENAI_COMPATIBLE_BASE_URL") or "").rstrip("/")
+        base=(os.getenv("OPENAI_COMPATIBLE_BASE_URL") or os.getenv("OPENAI_BASE_URL") or "").rstrip("/")
         if base.endswith(":11434/v1"):
             schema=json.loads(Path("schemas/prediction.schema.json").read_text(encoding="utf-8"))
             payload={"model":self.model_id,"messages":[{"role":"system","content":system_prompt},{"role":"user","content":user_prompt}],"format":schema,"stream":False,"options":{"temperature":config.get("temperature",0),"top_p":config.get("top_p",1.0),"num_predict":config.get("max_output_tokens",500)}}
@@ -16,7 +16,12 @@ class OpenAICompatibleAdapter(ModelAdapter):
             from openai import OpenAI
         except ImportError as e: raise RuntimeError("install openai") from e
         key=os.getenv("TOKENROUTER_API_KEY") or os.getenv("OPENAI_API_KEY")
-        client=OpenAI(api_key=key, base_url=os.getenv("OPENAI_COMPATIBLE_BASE_URL"))
+        if not key:
+            raise RuntimeError("set TOKENROUTER_API_KEY or OPENAI_API_KEY for the OpenAI-compatible provider")
+        if not base:
+            raise RuntimeError("set OPENAI_COMPATIBLE_BASE_URL or OPENAI_BASE_URL for the OpenAI-compatible provider")
+        retries=max(0,int(config.get("retry_attempts",3))-1)
+        client=OpenAI(api_key=key, base_url=base, timeout=config.get("timeout_seconds",60), max_retries=retries)
         requested={k:config[k] for k in ("temperature","top_p") if k in config}
         if "max_output_tokens" in config:
             requested["max_tokens"] = config["max_output_tokens"]

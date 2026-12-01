@@ -1,4 +1,16 @@
 models:
+  openai:
+    provider: openai
+    model: REPLACE_WITH_EXACT_MODEL_ID
+  anthropic:
+    provider: anthropic
+    model: REPLACE_WITH_EXACT_MODEL_ID
+  google:
+    provider: google
+    model: REPLACE_WITH_EXACT_MODEL_ID
+  local_hf_example:
+    provider: local_hf
+    model: REPLACE_WITH_EXACT_MODEL_ID
   gpt:
     provider: openai_compatible
     model: REPLACE_WITH_EXACT_MODEL_ID
@@ -11,4 +23,12 @@ models:
   open_source:
     provider: openai_compatible
     model: qwen:4b
+  asu_qwen38_27b:
+    provider: openai_compatible
+    model: qwen38-27b
+    # Qwen may consume the default 500-token budget reasoning before it emits
+    # the required JSON. Keep this model-specific so other providers can use
+    # their own output limits.
+    inference:
+      max_output_tokens: 2000
 
